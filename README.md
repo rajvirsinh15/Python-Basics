@@ -1,8 +1,8 @@
 # Python Basics
 
-This repository contains beginner-friendly Python programs covering:
+This repository contains beginner-friendly Python programs.
 
-Topics Covered
+## Topics Covered
 
 - Variables
 - Data Types
@@ -17,6 +17,3 @@ Topics Covered
 - Sets
 - Strings
 - Exception Handling
-
-
---Rajvirsinh Chavda
